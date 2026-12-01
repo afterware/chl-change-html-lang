@@ -1,0 +1,13 @@
+{
+  "slug": "chl-change-html-lang",
+  "version": "1.1.6",
+  "package_sha256": "8fb0f8e830c7a9eab88eefee4ccd32911b4195021cfa80c9fc021d158954c181",
+  "tree_sha256": "45e78b3aeeaa7764fc6e45d90511a31b8186ac7a7afb4651f2efc3e2e33e7c0c",
+  "changes": {},
+  "verified_files": 5,
+  "fixture_sha256": "6ad38d9935153b524bf365de0375ae88bad4b05f26e81155ea506c315074ba56",
+  "passed": true,
+  "wordpress": "7.1.5",
+  "php": "8.6.0",
+  "image": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4"
+}

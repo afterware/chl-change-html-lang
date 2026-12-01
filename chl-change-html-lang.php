@@ -7,12 +7,13 @@
  * @package           Chl_Change_Html_Lang
  *
  * @wordpress-plugin
- * Plugin Name:       CHL-Change HTML Lang
+ * Plugin Name:       CHL-Change HTML Lang — Afterware
+ * Update URI: https://updates.afterware.io/chl-change-html-lang
  * Plugin URI:        https://wordpress.org/plugins/chl-change-html-lang/
  * Description:       A simple and very lightweight WordPress SEO plugin for changing HTML language attribute value in the header. Navigate to Settings → General for changing HTML lang attributes.
- * Version:           1.1.6
- * Requires at least: 4.0
- * Requires PHP:      5.3
+ * Version:           1.1.6.1
+ * Requires at least: 6.8.3
+ * Requires PHP:      8.3.28
  * Author:            pratik
  * Author URI:        https://profiles.wordpress.org/pratikkry
  * License:           GPL v3
